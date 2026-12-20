@@ -19,7 +19,7 @@ if (hasReleaseSigning) {
 }
 
 android {
-    namespace = "it.tndigit.clinical_results"
+    namespace = "it.anicolod.clinical_results"
 
     // Segue la versione indicata da Flutter.
     //
@@ -46,7 +46,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "it.tndigit.clinical_results"
+        applicationId = "it.anicolod.clinical_results"
         // ML Kit richiede almeno il livello 21.
         minSdk = maxOf(flutter.minSdkVersion, 21)
         targetSdk = flutter.targetSdkVersion
